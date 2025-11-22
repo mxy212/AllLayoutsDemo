@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:padding="8dp">
+
+    <!-- 标题行 -->
+    <TableRow>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hello TableLayout"
+            android:textColor="#EEEEEE"
+            android:textSize="18sp"
+            android:layout_span="2"
+            android:background="#000000"
+            android:padding="8dp"
+            android:gravity="center_horizontal"/>
+    </TableRow>
+
+    <!-- 第1行：Open... -->
+    <TableRow android:background="#2C2C2C">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Open..."
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="8dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ctrl-O"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="8dp"
+            android:gravity="right"/>
+    </TableRow>
+
+    <!-- 第2行：Save... -->
+    <TableRow android:background="#2C2C2C">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Save..."
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="8dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ctrl-S"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="8dp"
+            android:gravity="right"/>
+    </TableRow>
+
+    <!-- 第3行：Save As... -->
+    <TableRow android:background="#2C2C2C">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Save As..."
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="8dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ctrl-Shift-S"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="8dp"
+            android:gravity="right"/>
+    </TableRow>
+
+    <!-- 分隔线 -->
+    <TableRow android:background="#808080" android:layout_height="1dp">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_span="2"/>
+    </TableRow>
+
+    <!-- 第4行：X Import... -->
+    <TableRow android:background="#2C2C2C">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="X Import..."
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="8dp"/>
+    </TableRow>
+
+    <!-- 第5行：X Export... -->
+    <TableRow android:background="#2C2C2C">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="X Export..."
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="8dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ctrl-E"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="8dp"
+            android:gravity="right"/>
+    </TableRow>
+
+    <!-- 分隔线 -->
+    <TableRow android:background="#808080" android:layout_height="1dp">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_span="2"/>
+    </TableRow>
+
+    <!-- 第6行：Quit -->
+    <TableRow android:background="#2C2C2C">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Quit"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="8dp"/>
+    </TableRow>
+
+</TableLayout>

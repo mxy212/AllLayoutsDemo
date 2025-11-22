@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:rowCount="4"
+    android:columnCount="4"
+    android:useDefaultMargins="false"
+    android:alignmentMode="alignBounds">
+
+    <!-- 第一行 -->
+    <TextView
+        android:layout_row="0"
+        android:layout_column="0"
+        android:text="One,One"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/border"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_row="0"
+        android:layout_column="1"
+        android:text="One,Two"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/border"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_row="0"
+        android:layout_column="2"
+        android:text="One,Three"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/border"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_row="0"
+        android:layout_column="3"
+        android:text="One,Four"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/border"
+        android:gravity="center"/>
+
+    <!-- 第二行 -->
+    <TextView
+        android:layout_row="1"
+        android:layout_column="0"
+        android:text="Two,One"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/border"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_row="1"
+        android:layout_column="1"
+        android:text="Two,Two"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/border"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_row="1"
+        android:layout_column="2"
+        android:text="Two,Three"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/border"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_row="1"
+        android:layout_column="3"
+        android:text="Two,Four"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/border"
+        android:gravity="center"/>
+
+    <!-- 第三行 -->
+    <TextView
+        android:layout_row="2"
+        android:layout_column="0"
+        android:text="Three,One"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/border"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_row="2"
+        android:layout_column="1"
+        android:text="Three,Two"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/border"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_row="2"
+        android:layout_column="2"
+        android:text="Three,Three"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/border"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_row="2"
+        android:layout_column="3"
+        android:text="Three,Four"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/border"
+        android:gravity="center"/>
+
+    <!-- 第四行 -->
+    <TextView
+        android:layout_row="3"
+        android:layout_column="0"
+        android:text="Four,One"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/border"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_row="3"
+        android:layout_column="1"
+        android:text="Four,Two"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/border"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_row="3"
+        android:layout_column="2"
+        android:text="Four,Three"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/border"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_row="3"
+        android:layout_column="3"
+        android:text="Four,Four"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/border"
+        android:gravity="center"/>
+
+</GridLayout>

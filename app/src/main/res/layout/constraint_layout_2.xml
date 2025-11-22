@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <!-- 顶部三张图片：卫星、火箭、火星车（水平排列） -->
+    <ImageView
+        android:id="@+id/ivTopSatellite"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ic_satellite"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/ivTopRocket"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="16dp"/>
+
+    <ImageView
+        android:id="@+id/ivTopRocket"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ic_rocket"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toEndOf="@id/ivTopSatellite"
+        app:layout_constraintEnd_toStartOf="@id/ivTopRover"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"/>
+
+    <ImageView
+        android:id="@+id/ivTopRover"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ic_rover"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toEndOf="@id/ivTopRocket"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="20dp"/>
+
+    <!-- 顶部绿色区域：DCA（水平约束：start→parent，end→ivArrow） -->
+    <TextView
+        android:id="@+id/tvDCA"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:background="#2E7D32"
+        android:text="DCA"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/ivTopSatellite"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/ivArrow"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="8dp"/>
+
+    <!-- 双向箭头（水平约束：start→tvDCA，end→tvMars） -->
+    <ImageView
+        android:id="@+id/ivArrow"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:src="@drawable/ic_arrow_double"
+        app:layout_constraintTop_toBottomOf="@id/ivTopRocket"
+        app:layout_constraintStart_toEndOf="@id/tvDCA"
+        app:layout_constraintEnd_toStartOf="@id/tvMars"
+        android:layout_marginTop="15dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"/>
+
+    <!-- 顶部绿色区域：MARS（水平约束：start→ivArrow，end→parent） -->
+    <TextView
+        android:id="@+id/tvMars"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:background="#2E7D32"
+        android:text="MARS"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/ivTopRover"
+        app:layout_constraintStart_toEndOf="@id/ivArrow"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="30dp"/>
+
+    <!-- One Way 区域：使用 LinearLayout 包裹文本和开关 -->
+    <LinearLayout
+        android:id="@+id/oneWayArea"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:background="#E65100"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        app:layout_constraintTop_toBottomOf="@id/tvDCA"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="20dp">
+
+        <TextView
+            android:id="@+id/tvOneWay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="One Way"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"/>
+
+        <ImageView
+            android:id="@+id/ivSwitch"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/btn_radio"
+            android:layout_marginStart="16dp"/>
+
+    </LinearLayout>
+
+    <!-- 1 Traveller 区域 -->
+    <TextView
+        android:id="@+id/tvTraveller"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="10dp"
+        android:background="#E65100"
+        android:gravity="center"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:text="1 Traveller"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/oneWayArea"
+        tools:ignore="TextContrastCheck" />
+    <!-- 行星图片（水平约束：start→parent，end→parent，居中） -->
+
+    <!-- 火箭图片（水平约束：end→ivPlanet（正左边）；垂直约束：居中对齐行星） -->
+
+    <ImageView
+        android:id="@+id/ivPlanet"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginBottom="252dp"
+        android:src="@drawable/ic_planet"
+        app:layout_constraintBottom_toTopOf="@id/btnDepart"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/ivRocket"
+        android:layout_width="40dp"
+        android:layout_height="60dp"
+        android:src="@drawable/ic_rocket"
+        app:layout_constraintEnd_toStartOf="@id/ivPlanet"
+        app:layout_constraintTop_toTopOf="@id/ivPlanet"
+        app:layout_constraintBottom_toBottomOf="@id/ivPlanet"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- 底部 DEPART 按钮（水平约束：start→parent，end→parent） -->
+    <Button
+        android:id="@+id/btnDepart"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#2E7D32"
+        android:text="DEPART"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:layout_marginBottom="30dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
